@@ -1,4 +1,4 @@
-# Personal Portfolio — Frontend & HTML/CSS Developer
+<!-- # Personal Portfolio — Frontend & HTML/CSS Developer
 
 🔗 **Portfolio:** [revcheg.github.io](https://revcheg.github.io)
 
@@ -15,4 +15,4 @@ A personal portfolio website showcasing my commercial and pet projects, technica
 
 - **Markup & Styling:** HTML5, CSS3, SASS/SCSS, BEM, CSS Grid, Flexbox
 - **Scripting:** Vanilla JavaScript (ES6+), DOM API, REST API
-- **Build & Tools:** Webpack, Git, Figma
+- **Build & Tools:** Webpack, Git, Figma -->
