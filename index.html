@@ -1,25 +1,106 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="en">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>REVO</title>
-	<link href="assets/css/style.css" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>REVO — Frontend / HTML &amp; CSS developer</title>
+<meta name="description" content="Portfolio website of a Frontend / HTML and CSS developer: a hero with a giant name whose letters change weight under the cursor, highlights and skills (HTML5, CSS3, Sass, accessibility, performance), education and courses on a timeline, selected projects and contacts. Smooth scrolling, dark and light themes, violet and peach accents. Looks like a personal developer site or resume landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300..700&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-	<section id="home" class="pfblock-image screen-height">
-  	<div class="home-overlay"></div>
-		<div class="intro">
-			<div class="start">Вітаю, мене звати Max Sharing, та я</div>
-			<h1>Front-end developer</h1>
-			<div class="start">І це мій старий сайт &#128534;, новий пока готується &#128560;</div>
-		</div>
-	</section>
+<div class="bar" aria-hidden="true"></div>
 
-	<script src="assets/js/jquery-1.11.1.min.js"></script>
-	<script src="assets/bootstrap/js/bootstrap.min.js"></script>
-	<script src="assets/js/jquery.sticky.js"></script>
-  <script src="assets/js/waypoints.min.js"></script>
-	<script src="assets/js/custom.js"></script>
+<nav class="nav" aria-label="Navigation">
+  <a class="brand" href="#top">REVO</a>
+  <a href="#stack">Stack</a>
+  <a href="#edu">Education</a>
+  <a href="#work">Work</a>
+  <a href="#contact">Contact</a>
+  <button type="button" id="theme" aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+</nav>
+
+<header class="hero" id="top">
+  <div class="aur" aria-hidden="true"><i></i><i></i><i></i></div>
+  <p class="hi">Hi, I’m</p>
+  <h1 class="name" aria-label="REVO"><span style="--i:0">R</span><span style="--i:1">E</span><span style="--i:2">V</span><span style="--i:3">O</span></h1>
+  <div class="hero-foot">
+    <div>
+      <p class="status">Open to new projects</p>
+      <p class="lead">Frontend / HTML &amp; CSS developer. I turn Figma designs into clean, semantic, fast and accessible responsive pages.</p>
+    </div>
+    <div class="cta">
+      <a class="btn main" href="#work">View my work</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="sec" id="stack">
+  <div class="grid">
+    <div class="side"><h2>Stack</h2><p>Markup, styling and tooling I work with every day.</p></div>
+    <div>
+      <div class="hl"><p class="hl-lead">A Frontend / HTML &amp; CSS developer with a strong focus on clean, semantic and performant code.</p>
+        <dl>
+          <div><dt>Pixel-perfect layout</dt><dd>Fast, accessible and well-structured responsive pages built from Figma designs.</dd></div>
+          <div><dt>Standards and quality</dt><dd>Responsive and adaptive layout, cross-browser compatibility, valid semantic markup and Web Accessibility (A11y).</dd></div>
+          <div><dt>Web performance</dt><dd>Asset optimization, minification and layout stability, measured with Core Web Vitals and PageSpeed.</dd></div>
+          <div><dt>Backend basics</dt><dd>Familiar with basic backend integration (PHP, MySQL).</dd></div>
+        </dl></div>
+      <div class="grp"><h3>HTML / CSS and layout</h3><p>Clean, semantic markup and styles that scale.</p>
+        <ul class="tech"><li>HTML5 and CSS3</li><li>CSS Grid and Flexbox</li><li>Sass / SCSS</li><li>BEM</li><li>Semantic, valid markup</li><li>Responsive design</li><li>Cross-browser compatibility</li><li>Accessibility (A11y)</li><li>Bootstrap</li></ul></div>
+      <div class="grp"><h3>JavaScript and build tools</h3><p>Enough JavaScript to bring a layout to life, bundled properly.</p>
+        <ul class="tech"><li>Vanilla JS (ES6+)</li><li>DOM API</li><li>Webpack</li></ul></div>
+      <div class="grp"><h3>Web performance</h3><p>Pages that load fast and stay stable while they do.</p>
+        <ul class="tech"><li>Core Web Vitals</li><li>PageSpeed</li><li>Asset optimization</li><li>Minification</li><li>Layout stability</li></ul></div>
+      <div class="grp"><h3>Tools and integration</h3><p>From design handoff to a deployed page.</p>
+        <ul class="tech"><li>Figma</li><li>Photoshop</li><li>Git (GitHub, GitLab)</li><li>CLI / Bash</li><li>PHP and MySQL (basics)</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="edu">
+  <div class="grid">
+    <div class="side"><h2>Education and courses</h2><p>A university foundation and constant growth through courses.</p></div>
+    <div class="tl" id="tl">
+      <div class="ev"><time>2018 – 2022</time><h3>Bachelor’s degree, applied computer science</h3><p>University name. Algorithms, databases, networks and computer graphics. Thesis on web interfaces.</p></div>
+      <div class="ev"><time>2021</time><h3>Algorithms and data structures</h3><p>Online course. Solved about two hundred problems and learned to judge a solution’s complexity at a glance.</p></div>
+      <div class="ev"><time>2022</time><h3>Frontend development bootcamp</h3><p>Nine months of practice: markup, Sass, JavaScript, team projects and a first production release.</p></div>
+      <div class="ev"><time>2024</time><h3>Web accessibility and performance</h3><p>WCAG basics, screen reader testing, Core Web Vitals and asset optimization.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="work">
+  <div class="grid">
+    <div class="side"><h2>Work</h2><p>Selected projects. Hover a title to see a preview.</p></div>
+    <div class="projs">
+      <a class="proj" href="#contact" data-n="Pulse" data-g="linear-gradient(135deg,#6a4cff,#22d3ee)"><h3>Pulse</h3><p class="d"><b>Analytics dashboard layout</b>HTML5, SCSS, Vanilla JS. Pixel-perfect from Figma, responsive from 320px up.</p><span class="y">2026</span><div class="thumb" style="--g:linear-gradient(135deg,#6a4cff,#22d3ee)">Pulse</div></a>
+      <a class="proj" href="#contact" data-n="Orbit" data-g="linear-gradient(135deg,#ff7a45,#ff4d8d)"><h3>Orbit</h3><p class="d"><b>SCSS component library</b>BEM, SCSS, Webpack. Forty reusable blocks with live examples.</p><span class="y">2025</span><div class="thumb" style="--g:linear-gradient(135deg,#ff7a45,#ff4d8d)">Orbit</div></a>
+      <a class="proj" href="#contact" data-n="Atlas" data-g="linear-gradient(135deg,#0b8aa8,#7ee7a8)"><h3>Atlas</h3><p class="d"><b>Travel landing page</b>CSS Grid, Flexbox, Vanilla JS. Fully responsive, 98 on PageSpeed.</p><span class="y">2025</span><div class="thumb" style="--g:linear-gradient(135deg,#0b8aa8,#7ee7a8)">Atlas</div></a>
+      <a class="proj" href="#contact" data-n="Nimbus" data-g="linear-gradient(135deg,#2b2e6e,#b9a8ff)"><h3>Nimbus</h3><p class="d"><b>Accessible bank website</b>Semantic HTML, A11y, Bootstrap. Keyboard friendly and cross-browser tested.</p><span class="y">2024</span><div class="thumb" style="--g:linear-gradient(135deg,#2b2e6e,#b9a8ff)">Nimbus</div></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <h2>Got an idea? Let’s talk.</h2>
+  <a class="mail" id="mail" href="mailto:hello@revo.dev">hello@revo.dev</a>
+  <div class="links">
+    <a href="https://github.com/" rel="noopener">GitHub</a>
+    <a href="https://t.me/" rel="noopener">Telegram</a>
+    <a href="https://linkedin.com/" rel="noopener">LinkedIn</a>
+  </div>
+</section>
+</main>
+
+<footer><span>© 2026 REVO</span><a href="#top">Back to top</a></footer>
+<div class="pv" id="pv" aria-hidden="true"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="js/script.js"></script>
 </body>
 </html>
