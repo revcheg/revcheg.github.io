@@ -77,6 +77,20 @@ ul{list-style:none;margin:0;padding:0}
 .hl dt{font:600 .95rem/1.4 var(--f-d);letter-spacing:-.01em}
 .hl dd{margin:0;color:var(--mut)}
 @media (max-width:600px){.hl dl div{grid-template-columns:1fr}}
+/* experience */
+.job{padding:2.4rem 0;border-top:1px solid var(--line)}
+.job:first-child{border-top:0;padding-top:0}
+.job time{font:500 .95rem/1 var(--f-d);color:var(--a1)}
+.job h3{font-size:clamp(1.3rem,2.4vw,1.9rem);margin:.6rem 0 .3rem}
+.job .co{color:var(--mut);margin-bottom:1rem}
+.pts{list-style:disc;padding-left:1.2rem;max-width:40rem;color:var(--mut)}
+.pts li{margin:.4rem 0;padding-left:.2rem}
+.pts li::marker{color:var(--a2)}
+.jl{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.jl a{--c:var(--a1);display:inline-block;padding:.45rem .95rem;border:1px solid var(--line);border-radius:999px;font-size:.9rem;overflow-wrap:anywhere;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.jl li:nth-child(3n+2) a{--c:var(--a2)}
+.jl li:nth-child(3n) a{--c:var(--a3)}
+.jl a:hover,.jl a:focus-visible{color:color-mix(in srgb,var(--c) 70%,var(--ink));border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent);transform:translateY(-2px)}
 /* education */
 .tl{position:relative;padding-left:2.2rem;--fill:0}
 .tl::before,.tl::after{content:"";position:absolute;left:5px;top:.5rem;width:2px;border-radius:2px}
